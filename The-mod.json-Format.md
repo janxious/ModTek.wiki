@@ -196,6 +196,6 @@ JSON that is in the same `StreamingAssets` path as an existing manifest entry wi
 
 Merging follows mod load order.
 
-Merging JSON is described more in detail in the [JSON mod example article](https://github.com/Mpstark/ModTek/wiki/Writing-ModTek-JSON-mods). 
+Merging JSON is described more in detail in the [JSON mod example article](https://github.com/janxious/ModTek/wiki/Writing-ModTek-JSON-mods).
 
 Note: ***IF YOU NEED TO CHANGE SOMETHING IN AN ARRAY, YOU WILL HAVE TO COMPLETELY REPLACE THE ARRAY, INCLUDING CONTENT THAT YOU ARE NOT MODIFYING!*** This behavior is because BattleTech uses arrays in specific places where the behavior of other `MergeArrayHandling` options do not make sense.

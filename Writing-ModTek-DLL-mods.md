@@ -2,7 +2,7 @@ This will be a guide for writing a fairly simple mod -- making the Leopard have 
 
 ## Getting Started
 
-The easiest way to change how the game works is to see if you can do it by editing the game's JSON and writing a ModTek JSON mod -- some examples are [here](https://github.com/Mpstark/ModTek/wiki/Writing-ModTek-JSON-mods). You should only spend your time and effort if that time and effort is required to get your project working. HBS has provided a lot of tweaks to the way that the game works in JSON files and it's not uncommon that they've got something already in place. In this case however, there are none used by the game so we'll just have to make it.
+The easiest way to change how the game works is to see if you can do it by editing the game's JSON and writing a ModTek JSON mod -- some examples are [here](https://github.com/janxious/ModTek/wiki/Writing-ModTek-JSON-mods). You should only spend your time and effort if that time and effort is required to get your project working. HBS has provided a lot of tweaks to the way that the game works in JSON files and it's not uncommon that they've got something already in place. In this case however, there are none used by the game so we'll just have to make it.
 
 ### Tools
 
@@ -12,7 +12,7 @@ This tutorial/walkthrough uses:
 * [Visual Studio Community 2017](https://www.visualstudio.com/downloads/) to write and compile your mod's `.dll`
 * [dnSpy](https://github.com/0xd4d/dnSpy) to decompile game assembly back to C#
 * [Harmony](https://github.com/pardeike/Harmony) to patch methods at runtime
-* [BTML](https://github.com/Mpstark/BattleTechModLoader) and [ModTek](https://github.com/Mpstark/ModTek) obviously
+* [BTML](https://github.com/janxious/BattleTechModLoader) and [ModTek](https://github.com/janxious/ModTek) obviously
 
 ## Do Your Research
 
@@ -24,7 +24,7 @@ In our case, we want to simply add the condition that you cannot launch a missio
 
 Create a new project and solution with Visual Studio. You should target .net 3.5, as this is what the game is using.
 
-On the right, make sure that you add references to the `0Harmony.dll` and `Assembly-CSharp.dll`. If you will be using the settings from your `mod.json`, you will also need `Newtonsoft.Json.dll`. All of these files can be found in your `BATTLETECH\BattleTech_Data\managed` directory (except Harmony if you haven't installed BTML, which you should have). 
+On the right, make sure that you add references to the `0Harmony.dll` and `Assembly-CSharp.dll`. If you will be using the settings from your `mod.json`, you will also need `Newtonsoft.Json.dll`. All of these files can be found in your `BATTLETECH\BattleTech_Data\managed` directory (except Harmony if you haven't installed BTML, which you should have).
 
 It's a hassle to change the other references like System and such to match the installed game and unless you're doing something special, you can skip changing the references. You do not need to reference BTML or ModTek.
 
