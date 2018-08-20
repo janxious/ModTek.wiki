@@ -1,6 +1,10 @@
+BTML and ModTek were made by [Michael Starkweather](https://github.com/Mpstark).
+This guide uses the new ones updated by [Joel Meador](https://github.com/janxious).
+See [Compatibility Notes](#compatibility-notes).
+
 # Installing BattleTech Mod Loader
 
-BTML releases are hosted on GitHub [here](https://github.com/Mpstark/BattleTechModLoader/releases). Make sure that you are downloading the actual release (will be something like "BTML-v0.3.0.zip") instead of the source. Check the zip file, it should contain an `.exe` and a couple `.dll`s.
+BTML releases are hosted on GitHub [here](https://github.com/janxious/BattleTechModLoader/releases). Make sure that you are downloading the actual release (will be something like "BTML-v0.3.0.zip") instead of the source. Check the zip file, it should contain an `.exe` and a couple `.dll`s.
 
 Find where BattleTech has been installed to. You're looking for a folder called `BATTLETECH`. Default paths on windows are:
 
@@ -37,3 +41,23 @@ Download the ModTek mod that you want to install. All ModTek mods exist in their
 The resulting mod-folder must have a `mod.json` file in the first level -- something like this: `BATTLETECH\Mods\ModThatYouJustDownloaded\mod.json`. If it does not, then something is wrong, maybe your mod-folder contains the actual mod folder. If this is the case, just move the contents down a level.
 
 Your ModTek mod is now installed.
+
+
+# Compatibility Notes
+
+## BTML
+
+Compared with Mpstark's BTML v0.23, the new BTML loads earlier, enabling more features.
+It also has a command line interface.
+
+All [mods included in RogueTech](https://www.nexusmods.com/battletech/articles/27) are compatible with it, but other mods may be not.
+For example they may crash if they reference game constants during mod initialisation.
+
+New and old BTMLs cannot be used together.
+This new BTML will detect whether old BTML is already in use, but the old one will not.
+If you want to downgrade after trying the new version, please revert the original dll first.
+
+## ModTek
+
+One of the features enabled by the earlier load is a loading screen that shows the progress of mod load.
+It is important when the player have multiple big mods installed, such as [RogueTech](https://www.nexusmods.com/battletech/mods/79), which combines hundreds of new components with thousands of new star systems.
