@@ -1,4 +1,4 @@
-BTML and ModTek were made by [Michael Starkweather](https://github.com/Mpstark).
+BattleTechModLoader (BTML) and ModTek were made by [Michael Starkweather](https://github.com/Mpstark).
 This guide uses the new ones updated by [Joel Meador](https://github.com/janxious).
 See [Compatibility Notes](#compatibility-notes).
 
