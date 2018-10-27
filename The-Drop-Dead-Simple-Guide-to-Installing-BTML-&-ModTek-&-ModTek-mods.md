@@ -29,7 +29,7 @@ BTML is now installed.
 
 Download `ModTek.dll` from the GitHub Releases page [here](https://github.com/janxious/ModTek/releases). Current releases should contain a dll file and a unity asset file.
 
-Navigate back to `BATTLETECH\`. If there isn't a `BATTLETECH\Mods\` folder, create it. This folder will be `BattleTech.app/Contents/Resources/Mods` on MacOS. Move `ModTek.dll` into the `BATTLETECH\Mods\` folder.
+Navigate back to `BATTLETECH\`. If there isn't a `BATTLETECH\Mods\` folder, create it. This folder will be `BattleTech.app/Contents/Resources/Mods` on MacOS. Move `ModTek.dll` and `modtekassetbundle` into the `BATTLETECH\Mods\` folder.
 
 ModTek is now installed. If BTML is also installed and injected, ModTek will add a "/W MODTEK" with the ModTek version number to the games main menu version number in the bottom left.  If you don't see ModTek list in the bottom right corner, BTML is likely not injected or you put ModTek.dll in the wrong place.  Double-check the previous instructions.
 
