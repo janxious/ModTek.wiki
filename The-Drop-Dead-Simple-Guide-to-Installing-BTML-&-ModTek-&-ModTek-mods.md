@@ -17,9 +17,14 @@ On MacOS:
 
 In this directory, there will be a `Managed` directory: `BATTLETECH\BattleTech_Data\Managed\` (`BattleTech.app/Contents/Resources/Data/Managed/` on MacOs). It will have lots of `.dll` files in it, including the one that we'll be injecting into, `Assembly-CSharp.dll`.
 
-Drag all of the files from the downloaded BTML zip into this folder. There should be `0Harmony.dll`, `BattleTechModLoader.dll` and `BattleTechModLoaderInjector.exe`.  They are all necessary.
+Drag all of the files from the downloaded BTML zip into this folder. There should be `0Harmony.dll`, `BattleTechModLoader.dll` and `BattleTechModLoaderInjector.exe`. They are all necessary.  Run `BattleTechModLoaderInjector.exe` after it has been moved into the `Managed` directory. It'll pop open a console window and inject into `Assembly-CSharp.dll` after backing it up. 
 
-Run `BattleTechModLoaderInjector.exe` after it has been moved into the `Managed` directory. On MacOS you will run this via the `mono` command: `mono BattleTechModLoaderInjector.exe`. It'll pop open a console window and inject into `Assembly-CSharp.dll` after backing it up. The file may be a little smaller after injecting, that's normal.  You can delete the injected file and rename the `.orig` file back, or run `BattleTechModLoaderInjector.exe /restore` from a command prompt with `Win+R` and type `cmd <enter>` (or via Terminal.app` on MacOS).  Deleting the `.orig` file will invalidate the `/restore` feature.
+## MacOS, Linux, and Command Line Users
+If you are comfortable in a command line interface (or on *nix), you can run `BattleTechModLoaderInjector.exe` with the `/help` parameter to see all your options. Additionally, you will see an option to run the injector executable and give it a manged folder parameter, so you can run the injector outside the managed folder. This is necessary on *nix unless you want to move DLLs around in the `Managed` folder. Additionally, on MacOS and Linux you will run the injector via the `mono` command: `mono BattleTechModLoaderInjector.exe`.
+
+## Post-Injection
+
+The `Assembly-CSharp.dll` file may be a little smaller after injecting. That's normal.  You can delete the injected file and rename the `.orig` file back, or run `BattleTechModLoaderInjector.exe /restore` from a command prompt with `Win+R` and type `cmd <enter>` (or via Terminal.app` on MacOS).  Deleting the `.orig` file will invalidate the `/restore` feature.
 
 Whatever you do, do not ever put `BattleTechModLoader.dll` or `0Harmony.dll` into the BattleTech `\Mods` folder. This will create an infinite loop of BTML loading itself -- it's not pretty.
 
@@ -27,12 +32,11 @@ BTML is now installed.
 
 # ModTek
 
-Download `ModTek.dll` from the GitHub Releases page [here](https://github.com/janxious/ModTek/releases). Current releases should contain a dll file and a unity asset file.
+Download `ModTek-vX.X.X.zip` (the Xs will be a specific version number) from the GitHub Releases page [here](https://github.com/janxious/ModTek/releases). Current releases should contain the `ModTek.dll` assembly and a unity asset file called `modtekassetbundle`.
 
-Navigate back to `BATTLETECH\`. If there isn't a `BATTLETECH\Mods\` folder, create it. This folder will be `BattleTech.app/Contents/Resources/Mods` on MacOS. Move `ModTek.dll` and `modtekassetbundle` into the `BATTLETECH\Mods\` folder.
+Navigate back to `BATTLETECH\`. If there isn't a `BATTLETECH\Mods\` folder, create it (this folder will be `BattleTech.app/Contents/Resources/Mods` on MacOS). Move `ModTek.dll` and `modtekassetbundle` into the `Mods` folder.
 
-ModTek is now installed. If BTML is also installed and injected, ModTek will add a "/W MODTEK" with the ModTek version number to the games main menu version number in the bottom left.  If you don't see ModTek list in the bottom right corner, BTML is likely not injected or you put ModTek.dll in the wrong place.  Double-check the previous instructions.
-
+ModTek is now installed. If BTML is also correctly installed and injected, ModTek will add a "/W MODTEK" with the ModTek version number to the game's main menu version number in the bottom left.  If you don't see ModTek list in the bottom right corner, BTML is likely not injected or you put ModTek.dll in the wrong place.  Double-check the previous instructions.
 
 # Installing a ModTek Mod
 
