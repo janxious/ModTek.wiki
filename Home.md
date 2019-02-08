@@ -1,3 +1,3 @@
-Welcome to the ModTek wiki! Check the side bar to the right for articles.
+You should use the version of ModTek at https://github.com/BattletechModders/ModTek/. This was the primary fork for most of 2018 but is no longer actively maintained.
 
-Much of this content all originated on https://github.com/Mpstark/ModTek/wiki
+If you need wiki content please go to https://github.com/BattletechModders/ModTek/wiki.
